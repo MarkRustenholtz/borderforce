@@ -1,420 +1,6 @@
 {
-  "generatedAt": "2026-11-29T11:26:43.575236+01:00",
+  "generatedAt": "2026-11-30T12:38:35.658633+01:00",
   "buses": [
-    {
-      "id": "flix:1404-8-0530112026-TO#NIT-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "1404-8-0530112026-TO#NIT-00",
-      "journeyRef": "1404-8-0530112026-TO#NIT-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus 1404",
-      "origin": "Turin (Vittorio Emanuele)",
-      "destination": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianStop": "Sanremo",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T09:50:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T11:00:00+01:00",
-      "etaTurbieIso": "2026-11-29T10:34:15+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "10:34",
-      "etaTurbieDisplay": "10h34",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.261287+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:404-1-0650112026-TO#MAA-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "404-1-0650112026-TO#MAA-00",
-      "journeyRef": "404-1-0650112026-TO#MAA-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus 404",
-      "origin": "Turin (Vittorio Emanuele)",
-      "destination": "Marseille (Saint-Charles)",
-      "lastItalianStop": "Savona (Stazione FS)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T10:10:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T12:30:00+01:00",
-      "etaTurbieIso": "2026-11-29T12:11:45+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "12:11",
-      "etaTurbieDisplay": "12h11",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.176687+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:728-13-0855112026-GNF#BAC-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "728-13-0855112026-GNF#BAC-00",
-      "journeyRef": "728-13-0855112026-GNF#BAC-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus 728",
-      "origin": "Genoa (Fanti d'Italia/Principe bus station)",
-      "destination": "Barcelona (Bus Terminal Nord)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T09:55:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T13:05:00+01:00",
-      "etaTurbieIso": "2026-11-29T12:45:51+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "12:45",
-      "etaTurbieDisplay": "12h45",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.349732+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:798-1-0820112026-MIO#MAA-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "798-1-0820112026-MIO#MAA-00",
-      "journeyRef": "798-1-0820112026-MIO#MAA-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus 798",
-      "origin": "Milan (Lampugnano bus station)",
-      "destination": "Marseille (Saint-Charles)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T11:40:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T15:05:00+01:00",
-      "etaTurbieIso": "2026-11-29T14:44:20+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "14:44",
-      "etaTurbieDisplay": "14h44",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.339018+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:1404-16-0600112026-GEN#NIT-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "1404-16-0600112026-GEN#NIT-00",
-      "journeyRef": "1404-16-0600112026-GEN#NIT-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus 1404",
-      "origin": "Geneva (central bus station)",
-      "destination": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianStop": "Sanremo",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T14:45:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T15:55:00+01:00",
-      "etaTurbieIso": "2026-11-29T15:29:15+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "15:29",
-      "etaTurbieDisplay": "15h29",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074040+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:482-1-0510112026-VE#MTP-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "482-1-0510112026-VE#MTP-00",
-      "journeyRef": "482-1-0510112026-VE#MTP-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus 482",
-      "origin": "Venice (Tronchetto)",
-      "destination": "Montpellier (Sabines)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice (Vauban Bus Station)",
-      "lastItalianScheduledIso": "2026-11-29T12:30:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T16:00:00+01:00",
-      "etaTurbieIso": "2026-11-29T15:48:24+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "15:48",
-      "etaTurbieDisplay": "15h48",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.203103+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:N1138-2-1025112026-MIO#LBO-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "N1138-2-1025112026-MIO#LBO-00",
-      "journeyRef": "N1138-2-1025112026-MIO#LBO-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus N1138",
-      "origin": "Milan (Lampugnano bus station)",
-      "destination": "Lisbon (Oriente)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T13:30:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T17:00:00+01:00",
-      "etaTurbieIso": "2026-11-29T16:38:50+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "16:38",
-      "etaTurbieDisplay": "16h38",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.511083+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:N719-16-1405112026-GNF#PQB-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "N719-16-1405112026-GNF#PQB-00",
-      "journeyRef": "N719-16-1405112026-GNF#PQB-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus N719",
-      "origin": "Genoa (Fanti d'Italia/Principe bus station)",
-      "destination": "Paris (Bercy Seine)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T15:05:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T18:10:00+01:00",
-      "etaTurbieIso": "2026-11-29T17:51:21+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "17:51",
-      "etaTurbieDisplay": "17h51",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.799785+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:728-11-1515112026-GNF#BAC-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "728-11-1515112026-GNF#BAC-00",
-      "journeyRef": "728-11-1515112026-GNF#BAC-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus 728",
-      "origin": "Genoa (Fanti d'Italia/Principe bus station)",
-      "destination": "Barcelona (Bus Terminal Nord)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T16:15:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T19:05:00+01:00",
-      "etaTurbieIso": "2026-11-29T18:47:52+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "18:47",
-      "etaTurbieDisplay": "18h47",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.519042+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:404-3-1355112026-TO#MAA-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "404-3-1355112026-TO#MAA-00",
-      "journeyRef": "404-3-1355112026-TO#MAA-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus 404",
-      "origin": "Turin (Vittorio Emanuele)",
-      "destination": "Marseille (Saint-Charles)",
-      "lastItalianStop": "Savona (Stazione FS)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T16:50:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T19:20:00+01:00",
-      "etaTurbieIso": "2026-11-29T19:00:26+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "19:00",
-      "etaTurbieDisplay": "19h00",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.723385+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:492-8-0700112026-M#NIT-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "492-8-0700112026-M#NIT-00",
-      "journeyRef": "492-8-0700112026-M#NIT-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus 492",
-      "origin": "Munich central bus station",
-      "destination": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice (Vauban Bus Station)",
-      "lastItalianScheduledIso": "2026-11-29T17:15:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T20:05:00+01:00",
-      "etaTurbieIso": "2026-11-29T19:55:41+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "19:55",
-      "etaTurbieDisplay": "19h55",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.574924+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:N718-5-1435112026-FIV#BDX-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "N718-5-1435112026-FIV#BDX-00",
-      "journeyRef": "N718-5-1435112026-FIV#BDX-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus N718",
-      "origin": "Florence (Villa Costanza)",
-      "destination": "Bordeaux (Saint-Jean - Paludate)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T18:35:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T21:20:00+01:00",
-      "etaTurbieIso": "2026-11-29T21:03:22+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "21:03",
-      "etaTurbieDisplay": "21h03",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.119305+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:N1719-2-1720112026-TO#CLF-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "N1719-2-1720112026-TO#CLF-00",
-      "journeyRef": "N1719-2-1720112026-TO#CLF-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus N1719",
-      "origin": "Turin (Vittorio Emanuele)",
-      "destination": "Clermont-Ferrand (Bus Station)",
-      "lastItalianStop": "Turin (Vittorio Emanuele)",
-      "nextFrenchStop": "Nice (Vauban Bus Station)",
-      "lastItalianScheduledIso": "2026-11-29T18:20:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-29T22:40:00+01:00",
-      "etaTurbieIso": "2026-11-29T22:31:26+01:00",
-      "etaTurbieDate": "2026-11-29",
-      "etaTurbieTime": "22:31",
-      "etaTurbieDisplay": "22h31",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.417751+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:N758-3-1715112026-FIV#BAC-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "N758-3-1715112026-FIV#BAC-00",
-      "journeyRef": "N758-3-1715112026-FIV#BAC-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus N758",
-      "origin": "Florence (Villa Costanza)",
-      "destination": "Barcelona (Bus Terminal Nord)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T21:25:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-30T00:20:00+01:00",
-      "etaTurbieIso": "2026-11-30T00:02:21+01:00",
-      "etaTurbieDate": "2026-11-30",
-      "etaTurbieTime": "00:02",
-      "etaTurbieDisplay": "00h02",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.800350+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:N778-3-1920112026-BG#TLS-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "N778-3-1920112026-BG#TLS-00",
-      "journeyRef": "N778-3-1920112026-BG#TLS-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus N778",
-      "origin": "Bergamo (Bus Station)",
-      "destination": "Toulouse (Blagnac Airport)",
-      "lastItalianStop": "Turin (Vittorio Emanuele)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-29T23:15:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-30T03:20:00+01:00",
-      "etaTurbieIso": "2026-11-30T02:52:23+01:00",
-      "etaTurbieDate": "2026-11-30",
-      "etaTurbieTime": "02:52",
-      "etaTurbieDisplay": "02h52",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.976378+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:N523-3-1535112026-NAP#MAA-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "N523-3-1535112026-NAP#MAA-00",
-      "journeyRef": "N523-3-1535112026-NAP#MAA-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus N523",
-      "origin": "Naples (FS Park Stazione Centrale)",
-      "destination": "Marseille (Saint-Charles)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-30T02:30:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-30T05:20:00+01:00",
-      "etaTurbieIso": "2026-11-30T05:03:09+01:00",
-      "etaTurbieDate": "2026-11-30",
-      "etaTurbieTime": "05:03",
-      "etaTurbieDisplay": "05h03",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.793470+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:N728-4-1915112026-M#BAC-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "N728-4-1915112026-M#BAC-00",
-      "journeyRef": "N728-4-1915112026-M#BAC-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus N728",
-      "origin": "Munich central bus station",
-      "destination": "Barcelona (Bus Terminal Nord)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-30T05:15:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-30T08:05:00+01:00",
-      "etaTurbieIso": "2026-11-30T07:47:52+01:00",
-      "etaTurbieDate": "2026-11-30",
-      "etaTurbieTime": "07:47",
-      "etaTurbieDisplay": "07h47",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.261994+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:N482-1-1700112026-ZAG#MAP-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "N482-1-1700112026-ZAG#MAP-00",
-      "journeyRef": "N482-1-1700112026-ZAG#MAP-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus N482",
-      "origin": "Zagreb (Bus Station)",
-      "destination": "Marseille Airport (Bus Station)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-30T06:50:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-30T09:35:00+01:00",
-      "etaTurbieIso": "2026-11-30T09:18:34+01:00",
-      "etaTurbieDate": "2026-11-30",
-      "etaTurbieTime": "09:18",
-      "etaTurbieDisplay": "09h18",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.714564+01:00",
-      "cancelled": false
-    },
     {
       "id": "flix:1404-8-0530112026-TO#NIT-00:2026-11-30",
       "company": "FlixBus",
@@ -435,30 +21,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.261315+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:N1501-2-1850112026-SAC#NIT-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "N1501-2-1850112026-SAC#NIT-00",
-      "journeyRef": "N1501-2-1850112026-SAC#NIT-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus N1501",
-      "origin": "Sala Consilina",
-      "destination": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-30T09:15:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-30T11:55:00+01:00",
-      "etaTurbieIso": "2026-11-30T11:38:52+01:00",
-      "etaTurbieDate": "2026-11-30",
-      "etaTurbieTime": "11:38",
-      "etaTurbieDisplay": "11h38",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.189653+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.342217+01:00",
       "cancelled": false
     },
     {
@@ -481,7 +44,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.176716+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.256568+01:00",
       "cancelled": false
     },
     {
@@ -504,7 +67,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.349758+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.432266+01:00",
       "cancelled": false
     },
     {
@@ -527,7 +90,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.339045+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.421257+01:00",
       "cancelled": false
     },
     {
@@ -550,7 +113,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074067+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.162559+01:00",
       "cancelled": false
     },
     {
@@ -573,7 +136,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.203131+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.283132+01:00",
       "cancelled": false
     },
     {
@@ -596,53 +159,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.511122+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:N456A-2-1110112026-LBI#MAR-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "N456A-2-1110112026-LBI#MAR-00",
-      "journeyRef": "N456A-2-1110112026-LBI#MAR-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus N456A",
-      "origin": "Lublin, Bus Station Lublin",
-      "destination": "Marseille (Saint-Antoine)",
-      "lastItalianStop": "Sanremo",
-      "nextFrenchStop": "Nice (Vauban Bus Station)",
-      "lastItalianScheduledIso": "2026-11-30T16:35:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-30T18:00:00+01:00",
-      "etaTurbieIso": "2026-11-30T17:41:59+01:00",
-      "etaTurbieDate": "2026-11-30",
-      "etaTurbieTime": "17:41",
-      "etaTurbieDisplay": "17h41",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.837351+01:00",
-      "cancelled": false
-    },
-    {
-      "id": "flix:1922-3-0010112026-GAI#BCN-00:2026-11-29",
-      "company": "FlixBus",
-      "tripId": "1922-3-0010112026-GAI#BCN-00",
-      "journeyRef": "1922-3-0010112026-GAI#BCN-00",
-      "serviceDate": "2026-11-29",
-      "line": "FlixBus 1922",
-      "origin": "Galați (Autogara Zellit)",
-      "destination": "Barcelona (Airport Josep Tarradellas - El Prat - T2C)",
-      "lastItalianStop": "Turin (Vittorio Emanuele)",
-      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
-      "lastItalianScheduledIso": "2026-11-30T15:25:00+01:00",
-      "nextFrenchScheduledIso": "2026-11-30T19:10:00+01:00",
-      "etaTurbieIso": "2026-11-30T18:35:55+01:00",
-      "etaTurbieDate": "2026-11-30",
-      "etaTurbieTime": "18:35",
-      "etaTurbieDisplay": "18h35",
-      "quality": "ESTIME_GTFS_SHAPE",
-      "qualityLabel": "ESTIMÉ GTFS",
-      "interpolationRatio": 0.8485,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.562240+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.593962+01:00",
       "cancelled": false
     },
     {
@@ -665,7 +182,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.519071+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.601998+01:00",
       "cancelled": false
     },
     {
@@ -688,7 +205,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.723414+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.795660+01:00",
       "cancelled": false
     },
     {
@@ -711,7 +228,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.119333+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.212519+01:00",
       "cancelled": false
     },
     {
@@ -734,7 +251,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.417778+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.501215+01:00",
       "cancelled": false
     },
     {
@@ -757,7 +274,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.976403+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.057147+01:00",
       "cancelled": false
     },
     {
@@ -780,7 +297,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.793502+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.868770+01:00",
       "cancelled": false
     },
     {
@@ -803,7 +320,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.262020+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.342904+01:00",
       "cancelled": false
     },
     {
@@ -826,7 +343,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.714596+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.786803+01:00",
       "cancelled": false
     },
     {
@@ -849,7 +366,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979257+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060007+01:00",
       "cancelled": false
     },
     {
@@ -872,7 +389,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869554+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944589+01:00",
       "cancelled": false
     },
     {
@@ -895,7 +412,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.119878+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213100+01:00",
       "cancelled": false
     },
     {
@@ -918,7 +435,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378374+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461269+01:00",
       "cancelled": false
     },
     {
@@ -941,7 +458,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706306+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.778681+01:00",
       "cancelled": false
     },
     {
@@ -964,7 +481,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962032+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.042784+01:00",
       "cancelled": false
     },
     {
@@ -987,7 +504,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.837378+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.912252+01:00",
       "cancelled": false
     },
     {
@@ -1010,7 +527,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243487+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.323908+01:00",
       "cancelled": false
     },
     {
@@ -1033,7 +550,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742170+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817016+01:00",
       "cancelled": false
     },
     {
@@ -1056,7 +573,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.371089+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.453927+01:00",
       "cancelled": false
     },
     {
@@ -1079,7 +596,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.944521+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.022771+01:00",
       "cancelled": false
     },
     {
@@ -1102,7 +619,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.105735+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.197921+01:00",
       "cancelled": false
     },
     {
@@ -1125,7 +642,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979285+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060040+01:00",
       "cancelled": false
     },
     {
@@ -1148,7 +665,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869581+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944616+01:00",
       "cancelled": false
     },
     {
@@ -1171,7 +688,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.119915+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213126+01:00",
       "cancelled": false
     },
     {
@@ -1194,7 +711,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378402+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461299+01:00",
       "cancelled": false
     },
     {
@@ -1217,7 +734,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706345+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.778721+01:00",
       "cancelled": false
     },
     {
@@ -1240,7 +757,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962067+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.042824+01:00",
       "cancelled": false
     },
     {
@@ -1263,7 +780,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369134+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.451934+01:00",
       "cancelled": false
     },
     {
@@ -1286,7 +803,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171627+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251469+01:00",
       "cancelled": false
     },
     {
@@ -1309,7 +826,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.387925+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.470945+01:00",
       "cancelled": false
     },
     {
@@ -1332,7 +849,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243515+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.323938+01:00",
       "cancelled": false
     },
     {
@@ -1355,7 +872,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063610+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.151791+01:00",
       "cancelled": false
     },
     {
@@ -1378,7 +895,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074676+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.165703+01:00",
       "cancelled": false
     },
     {
@@ -1401,7 +918,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742199+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817045+01:00",
       "cancelled": false
     },
     {
@@ -1424,7 +941,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.371114+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.453953+01:00",
       "cancelled": false
     },
     {
@@ -1447,7 +964,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.944550+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.022801+01:00",
       "cancelled": false
     },
     {
@@ -1470,7 +987,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.105768+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.197950+01:00",
       "cancelled": false
     },
     {
@@ -1493,7 +1010,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979309+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060065+01:00",
       "cancelled": false
     },
     {
@@ -1516,7 +1033,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.787796+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.862964+01:00",
       "cancelled": false
     },
     {
@@ -1539,7 +1056,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869609+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944641+01:00",
       "cancelled": false
     },
     {
@@ -1562,7 +1079,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.119939+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213151+01:00",
       "cancelled": false
     },
     {
@@ -1585,7 +1102,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378425+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461325+01:00",
       "cancelled": false
     },
     {
@@ -1608,7 +1125,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706380+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.778755+01:00",
       "cancelled": false
     },
     {
@@ -1631,7 +1148,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962093+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.042861+01:00",
       "cancelled": false
     },
     {
@@ -1654,7 +1171,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369162+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.451964+01:00",
       "cancelled": false
     },
     {
@@ -1677,7 +1194,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171668+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251496+01:00",
       "cancelled": false
     },
     {
@@ -1700,7 +1217,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243540+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.323963+01:00",
       "cancelled": false
     },
     {
@@ -1723,7 +1240,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.867787+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.942780+01:00",
       "cancelled": false
     },
     {
@@ -1746,7 +1263,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820505+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895175+01:00",
       "cancelled": false
     },
     {
@@ -1769,7 +1286,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063640+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.151831+01:00",
       "cancelled": false
     },
     {
@@ -1792,7 +1309,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074702+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.165730+01:00",
       "cancelled": false
     },
     {
@@ -1815,7 +1332,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742224+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817071+01:00",
       "cancelled": false
     },
     {
@@ -1838,7 +1355,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.371138+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.453977+01:00",
       "cancelled": false
     },
     {
@@ -1861,7 +1378,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112215+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.204927+01:00",
       "cancelled": false
     },
     {
@@ -1884,7 +1401,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.105793+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.197976+01:00",
       "cancelled": false
     },
     {
@@ -1907,7 +1424,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979332+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060089+01:00",
       "cancelled": false
     },
     {
@@ -1930,7 +1447,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.787831+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.862994+01:00",
       "cancelled": false
     },
     {
@@ -1953,7 +1470,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869632+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944671+01:00",
       "cancelled": false
     },
     {
@@ -1976,7 +1493,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.259674+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.340505+01:00",
       "cancelled": false
     },
     {
@@ -1999,7 +1516,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.119962+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213174+01:00",
       "cancelled": false
     },
     {
@@ -2022,7 +1539,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378449+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461351+01:00",
       "cancelled": false
     },
     {
@@ -2045,7 +1562,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706407+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.778783+01:00",
       "cancelled": false
     },
     {
@@ -2068,7 +1585,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962120+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.042887+01:00",
       "cancelled": false
     },
     {
@@ -2091,7 +1608,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369193+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.451990+01:00",
       "cancelled": false
     },
     {
@@ -2114,7 +1631,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.402532+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.485689+01:00",
       "cancelled": false
     },
     {
@@ -2137,7 +1654,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9306,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.253406+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.334107+01:00",
       "cancelled": false
     },
     {
@@ -2160,7 +1677,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243564+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.323997+01:00",
       "cancelled": false
     },
     {
@@ -2183,7 +1700,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.001378+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.082233+01:00",
       "cancelled": false
     },
     {
@@ -2206,7 +1723,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820533+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895206+01:00",
       "cancelled": false
     },
     {
@@ -2229,7 +1746,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063679+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.151865+01:00",
       "cancelled": false
     },
     {
@@ -2252,7 +1769,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074727+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.165755+01:00",
       "cancelled": false
     },
     {
@@ -2275,7 +1792,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742250+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817096+01:00",
       "cancelled": false
     },
     {
@@ -2298,7 +1815,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.281475+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.362731+01:00",
       "cancelled": false
     },
     {
@@ -2321,7 +1838,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112242+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.204962+01:00",
       "cancelled": false
     },
     {
@@ -2344,7 +1861,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.105821+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198000+01:00",
       "cancelled": false
     },
     {
@@ -2367,7 +1884,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979356+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060114+01:00",
       "cancelled": false
     },
     {
@@ -2390,7 +1907,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.787860+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863021+01:00",
       "cancelled": false
     },
     {
@@ -2413,7 +1930,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869688+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944699+01:00",
       "cancelled": false
     },
     {
@@ -2436,7 +1953,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.259701+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.340533+01:00",
       "cancelled": false
     },
     {
@@ -2459,7 +1976,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.119985+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213210+01:00",
       "cancelled": false
     },
     {
@@ -2482,7 +1999,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378473+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461382+01:00",
       "cancelled": false
     },
     {
@@ -2505,7 +2022,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706434+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.778832+01:00",
       "cancelled": false
     },
     {
@@ -2528,7 +2045,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962144+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.042912+01:00",
       "cancelled": false
     },
     {
@@ -2551,7 +2068,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369217+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452016+01:00",
       "cancelled": false
     },
     {
@@ -2574,7 +2091,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171706+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251524+01:00",
       "cancelled": false
     },
     {
@@ -2597,7 +2114,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.387960+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.470985+01:00",
       "cancelled": false
     },
     {
@@ -2620,7 +2137,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.402560+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.485717+01:00",
       "cancelled": false
     },
     {
@@ -2643,7 +2160,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243588+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324022+01:00",
       "cancelled": false
     },
     {
@@ -2666,7 +2183,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.001409+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.082266+01:00",
       "cancelled": false
     },
     {
@@ -2689,7 +2206,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820557+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895234+01:00",
       "cancelled": false
     },
     {
@@ -2712,7 +2229,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063710+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.151892+01:00",
       "cancelled": false
     },
     {
@@ -2735,7 +2252,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074755+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.165779+01:00",
       "cancelled": false
     },
     {
@@ -2758,7 +2275,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742275+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817122+01:00",
       "cancelled": false
     },
     {
@@ -2781,7 +2298,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.281501+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.362759+01:00",
       "cancelled": false
     },
     {
@@ -2804,7 +2321,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112272+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.204988+01:00",
       "cancelled": false
     },
     {
@@ -2827,7 +2344,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.105845+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198024+01:00",
       "cancelled": false
     },
     {
@@ -2850,7 +2367,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979382+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060138+01:00",
       "cancelled": false
     },
     {
@@ -2873,7 +2390,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.787885+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863050+01:00",
       "cancelled": false
     },
     {
@@ -2896,7 +2413,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869717+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944726+01:00",
       "cancelled": false
     },
     {
@@ -2919,7 +2436,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.259726+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.340557+01:00",
       "cancelled": false
     },
     {
@@ -2942,7 +2459,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120008+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213235+01:00",
       "cancelled": false
     },
     {
@@ -2965,7 +2482,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378497+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461407+01:00",
       "cancelled": false
     },
     {
@@ -2988,7 +2505,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706461+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.778860+01:00",
       "cancelled": false
     },
     {
@@ -3011,7 +2528,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962169+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.042939+01:00",
       "cancelled": false
     },
     {
@@ -3034,7 +2551,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369240+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452041+01:00",
       "cancelled": false
     },
     {
@@ -3057,7 +2574,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171731+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251551+01:00",
       "cancelled": false
     },
     {
@@ -3080,7 +2597,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.402585+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.485745+01:00",
       "cancelled": false
     },
     {
@@ -3103,7 +2620,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243617+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324045+01:00",
       "cancelled": false
     },
     {
@@ -3126,7 +2643,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.001434+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.082292+01:00",
       "cancelled": false
     },
     {
@@ -3149,7 +2666,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820587+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895260+01:00",
       "cancelled": false
     },
     {
@@ -3172,7 +2689,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063736+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.151917+01:00",
       "cancelled": false
     },
     {
@@ -3195,7 +2712,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074779+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.165808+01:00",
       "cancelled": false
     },
     {
@@ -3218,7 +2735,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742303+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817147+01:00",
       "cancelled": false
     },
     {
@@ -3241,7 +2758,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.281526+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.362786+01:00",
       "cancelled": false
     },
     {
@@ -3264,7 +2781,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112296+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.205014+01:00",
       "cancelled": false
     },
     {
@@ -3287,7 +2804,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.105893+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198049+01:00",
       "cancelled": false
     },
     {
@@ -3310,7 +2827,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979406+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060162+01:00",
       "cancelled": false
     },
     {
@@ -3333,7 +2850,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.787910+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863082+01:00",
       "cancelled": false
     },
     {
@@ -3356,7 +2873,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869743+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944753+01:00",
       "cancelled": false
     },
     {
@@ -3379,7 +2896,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.259750+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.340582+01:00",
       "cancelled": false
     },
     {
@@ -3402,7 +2919,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120031+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213259+01:00",
       "cancelled": false
     },
     {
@@ -3425,7 +2942,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378522+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461435+01:00",
       "cancelled": false
     },
     {
@@ -3448,7 +2965,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706492+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.778889+01:00",
       "cancelled": false
     },
     {
@@ -3471,7 +2988,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962192+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.042964+01:00",
       "cancelled": false
     },
     {
@@ -3494,7 +3011,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.883336+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.958376+01:00",
       "cancelled": false
     },
     {
@@ -3517,7 +3034,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.402614+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.485770+01:00",
       "cancelled": false
     },
     {
@@ -3540,7 +3057,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9306,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.253440+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.334141+01:00",
       "cancelled": false
     },
     {
@@ -3563,7 +3080,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243653+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324071+01:00",
       "cancelled": false
     },
     {
@@ -3586,7 +3103,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820611+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895288+01:00",
       "cancelled": false
     },
     {
@@ -3609,7 +3126,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063760+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.151942+01:00",
       "cancelled": false
     },
     {
@@ -3632,7 +3149,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742327+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817177+01:00",
       "cancelled": false
     },
     {
@@ -3655,7 +3172,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.281549+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.362827+01:00",
       "cancelled": false
     },
     {
@@ -3678,7 +3195,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112322+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.205038+01:00",
       "cancelled": false
     },
     {
@@ -3701,7 +3218,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.105918+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198073+01:00",
       "cancelled": false
     },
     {
@@ -3724,7 +3241,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979429+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060189+01:00",
       "cancelled": false
     },
     {
@@ -3747,7 +3264,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869766+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944778+01:00",
       "cancelled": false
     },
     {
@@ -3770,7 +3287,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120058+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213284+01:00",
       "cancelled": false
     },
     {
@@ -3793,7 +3310,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378546+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461460+01:00",
       "cancelled": false
     },
     {
@@ -3816,7 +3333,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706516+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.778917+01:00",
       "cancelled": false
     },
     {
@@ -3839,7 +3356,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962216+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.042988+01:00",
       "cancelled": false
     },
     {
@@ -3862,7 +3379,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.883368+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.958405+01:00",
       "cancelled": false
     },
     {
@@ -3885,7 +3402,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243679+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324094+01:00",
       "cancelled": false
     },
     {
@@ -3908,7 +3425,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742359+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817205+01:00",
       "cancelled": false
     },
     {
@@ -3931,7 +3448,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.371173+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.454014+01:00",
       "cancelled": false
     },
     {
@@ -3954,7 +3471,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.944592+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.022855+01:00",
       "cancelled": false
     },
     {
@@ -3977,7 +3494,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.105945+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198096+01:00",
       "cancelled": false
     },
     {
@@ -4000,7 +3517,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979455+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060213+01:00",
       "cancelled": false
     },
     {
@@ -4023,7 +3540,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869789+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944829+01:00",
       "cancelled": false
     },
     {
@@ -4046,7 +3563,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120081+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213308+01:00",
       "cancelled": false
     },
     {
@@ -4069,7 +3586,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378576+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461488+01:00",
       "cancelled": false
     },
     {
@@ -4092,7 +3609,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706544+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.778943+01:00",
       "cancelled": false
     },
     {
@@ -4115,7 +3632,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962239+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043013+01:00",
       "cancelled": false
     },
     {
@@ -4138,7 +3655,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369273+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452073+01:00",
       "cancelled": false
     },
     {
@@ -4161,7 +3678,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171760+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251581+01:00",
       "cancelled": false
     },
     {
@@ -4184,7 +3701,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.387993+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.471019+01:00",
       "cancelled": false
     },
     {
@@ -4207,7 +3724,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243703+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324118+01:00",
       "cancelled": false
     },
     {
@@ -4230,7 +3747,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063792+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.151969+01:00",
       "cancelled": false
     },
     {
@@ -4253,7 +3770,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074812+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.165857+01:00",
       "cancelled": false
     },
     {
@@ -4276,7 +3793,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742386+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817230+01:00",
       "cancelled": false
     },
     {
@@ -4299,7 +3816,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.371196+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.454038+01:00",
       "cancelled": false
     },
     {
@@ -4322,7 +3839,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.944617+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.022886+01:00",
       "cancelled": false
     },
     {
@@ -4345,7 +3862,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.105970+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198126+01:00",
       "cancelled": false
     },
     {
@@ -4368,7 +3885,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979478+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060237+01:00",
       "cancelled": false
     },
     {
@@ -4391,7 +3908,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.787942+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863115+01:00",
       "cancelled": false
     },
     {
@@ -4414,7 +3931,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869815+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944857+01:00",
       "cancelled": false
     },
     {
@@ -4437,7 +3954,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120104+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213332+01:00",
       "cancelled": false
     },
     {
@@ -4460,7 +3977,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378601+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461512+01:00",
       "cancelled": false
     },
     {
@@ -4483,7 +4000,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706571+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.778971+01:00",
       "cancelled": false
     },
     {
@@ -4506,7 +4023,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962262+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043040+01:00",
       "cancelled": false
     },
     {
@@ -4529,7 +4046,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369296+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452098+01:00",
       "cancelled": false
     },
     {
@@ -4552,7 +4069,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171783+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251605+01:00",
       "cancelled": false
     },
     {
@@ -4575,7 +4092,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243726+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324144+01:00",
       "cancelled": false
     },
     {
@@ -4598,7 +4115,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.867833+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.942856+01:00",
       "cancelled": false
     },
     {
@@ -4621,7 +4138,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820656+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895319+01:00",
       "cancelled": false
     },
     {
@@ -4644,7 +4161,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063815+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.151996+01:00",
       "cancelled": false
     },
     {
@@ -4667,7 +4184,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074836+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.165882+01:00",
       "cancelled": false
     },
     {
@@ -4690,7 +4207,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742410+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817258+01:00",
       "cancelled": false
     },
     {
@@ -4713,7 +4230,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.371224+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.454068+01:00",
       "cancelled": false
     },
     {
@@ -4736,7 +4253,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112352+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.205068+01:00",
       "cancelled": false
     },
     {
@@ -4759,7 +4276,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.105995+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198155+01:00",
       "cancelled": false
     },
     {
@@ -4782,7 +4299,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979504+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060263+01:00",
       "cancelled": false
     },
     {
@@ -4805,7 +4322,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.787971+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863140+01:00",
       "cancelled": false
     },
     {
@@ -4828,7 +4345,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869841+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944882+01:00",
       "cancelled": false
     },
     {
@@ -4851,7 +4368,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.259782+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.340614+01:00",
       "cancelled": false
     },
     {
@@ -4874,7 +4391,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.143618+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.236461+01:00",
       "cancelled": false
     },
     {
@@ -4897,7 +4414,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120127+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213356+01:00",
       "cancelled": false
     },
     {
@@ -4920,7 +4437,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378630+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461537+01:00",
       "cancelled": false
     },
     {
@@ -4943,7 +4460,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706598+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.779001+01:00",
       "cancelled": false
     },
     {
@@ -4966,7 +4483,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962286+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043064+01:00",
       "cancelled": false
     },
     {
@@ -4989,7 +4506,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369319+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452127+01:00",
       "cancelled": false
     },
     {
@@ -5012,7 +4529,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.402659+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.485805+01:00",
       "cancelled": false
     },
     {
@@ -5035,7 +4552,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9306,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.253473+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.334178+01:00",
       "cancelled": false
     },
     {
@@ -5058,7 +4575,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243752+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324167+01:00",
       "cancelled": false
     },
     {
@@ -5081,7 +4598,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.001469+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.082332+01:00",
       "cancelled": false
     },
     {
@@ -5104,7 +4621,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820682+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895344+01:00",
       "cancelled": false
     },
     {
@@ -5127,7 +4644,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063839+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.152019+01:00",
       "cancelled": false
     },
     {
@@ -5150,7 +4667,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074859+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.165906+01:00",
       "cancelled": false
     },
     {
@@ -5173,7 +4690,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742437+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817282+01:00",
       "cancelled": false
     },
     {
@@ -5196,7 +4713,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.281582+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.362862+01:00",
       "cancelled": false
     },
     {
@@ -5219,7 +4736,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112375+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.205093+01:00",
       "cancelled": false
     },
     {
@@ -5242,7 +4759,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.106022+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198180+01:00",
       "cancelled": false
     },
     {
@@ -5265,7 +4782,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979527+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060289+01:00",
       "cancelled": false
     },
     {
@@ -5288,7 +4805,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.787995+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863167+01:00",
       "cancelled": false
     },
     {
@@ -5311,7 +4828,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869865+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944909+01:00",
       "cancelled": false
     },
     {
@@ -5334,7 +4851,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.259805+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.340637+01:00",
       "cancelled": false
     },
     {
@@ -5357,7 +4874,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.143659+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.236489+01:00",
       "cancelled": false
     },
     {
@@ -5380,7 +4897,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120150+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213380+01:00",
       "cancelled": false
     },
     {
@@ -5403,7 +4920,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378668+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461563+01:00",
       "cancelled": false
     },
     {
@@ -5426,7 +4943,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706624+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.779027+01:00",
       "cancelled": false
     },
     {
@@ -5449,7 +4966,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962314+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043103+01:00",
       "cancelled": false
     },
     {
@@ -5472,7 +4989,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369344+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452152+01:00",
       "cancelled": false
     },
     {
@@ -5495,7 +5012,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171810+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251631+01:00",
       "cancelled": false
     },
     {
@@ -5518,7 +5035,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.388023+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.471052+01:00",
       "cancelled": false
     },
     {
@@ -5541,7 +5058,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.402684+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.485841+01:00",
       "cancelled": false
     },
     {
@@ -5564,7 +5081,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243775+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324190+01:00",
       "cancelled": false
     },
     {
@@ -5587,7 +5104,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.001493+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.082356+01:00",
       "cancelled": false
     },
     {
@@ -5610,7 +5127,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820705+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895369+01:00",
       "cancelled": false
     },
     {
@@ -5633,7 +5150,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063862+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.152042+01:00",
       "cancelled": false
     },
     {
@@ -5656,7 +5173,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074883+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.165930+01:00",
       "cancelled": false
     },
     {
@@ -5679,7 +5196,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742464+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817309+01:00",
       "cancelled": false
     },
     {
@@ -5702,7 +5219,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.281604+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.362889+01:00",
       "cancelled": false
     },
     {
@@ -5725,7 +5242,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112398+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.205120+01:00",
       "cancelled": false
     },
     {
@@ -5748,7 +5265,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.106049+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198208+01:00",
       "cancelled": false
     },
     {
@@ -5771,7 +5288,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979551+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060313+01:00",
       "cancelled": false
     },
     {
@@ -5794,7 +5311,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.788019+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863192+01:00",
       "cancelled": false
     },
     {
@@ -5817,7 +5334,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869888+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944933+01:00",
       "cancelled": false
     },
     {
@@ -5840,7 +5357,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.259828+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.340665+01:00",
       "cancelled": false
     },
     {
@@ -5863,7 +5380,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.143685+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.236516+01:00",
       "cancelled": false
     },
     {
@@ -5886,7 +5403,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120173+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213409+01:00",
       "cancelled": false
     },
     {
@@ -5909,7 +5426,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378692+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461587+01:00",
       "cancelled": false
     },
     {
@@ -5932,7 +5449,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706663+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.779051+01:00",
       "cancelled": false
     },
     {
@@ -5955,7 +5472,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962337+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043131+01:00",
       "cancelled": false
     },
     {
@@ -5978,7 +5495,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369367+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452178+01:00",
       "cancelled": false
     },
     {
@@ -6001,7 +5518,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171833+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251654+01:00",
       "cancelled": false
     },
     {
@@ -6024,7 +5541,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.402708+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.485865+01:00",
       "cancelled": false
     },
     {
@@ -6047,7 +5564,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243798+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324213+01:00",
       "cancelled": false
     },
     {
@@ -6070,7 +5587,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.001519+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.082380+01:00",
       "cancelled": false
     },
     {
@@ -6093,7 +5610,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820732+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895396+01:00",
       "cancelled": false
     },
     {
@@ -6116,7 +5633,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063886+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.152066+01:00",
       "cancelled": false
     },
     {
@@ -6139,7 +5656,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074907+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.165955+01:00",
       "cancelled": false
     },
     {
@@ -6162,7 +5679,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742489+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817334+01:00",
       "cancelled": false
     },
     {
@@ -6185,7 +5702,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.281632+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.362913+01:00",
       "cancelled": false
     },
     {
@@ -6208,7 +5725,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112426+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.205145+01:00",
       "cancelled": false
     },
     {
@@ -6231,7 +5748,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.106073+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198233+01:00",
       "cancelled": false
     },
     {
@@ -6254,7 +5771,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979573+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060336+01:00",
       "cancelled": false
     },
     {
@@ -6277,7 +5794,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.788043+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863221+01:00",
       "cancelled": false
     },
     {
@@ -6300,7 +5817,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869911+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944959+01:00",
       "cancelled": false
     },
     {
@@ -6323,7 +5840,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.259851+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.340693+01:00",
       "cancelled": false
     },
     {
@@ -6346,7 +5863,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120196+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213433+01:00",
       "cancelled": false
     },
     {
@@ -6369,7 +5886,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378716+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461611+01:00",
       "cancelled": false
     },
     {
@@ -6392,7 +5909,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706690+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.779077+01:00",
       "cancelled": false
     },
     {
@@ -6415,7 +5932,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962363+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043156+01:00",
       "cancelled": false
     },
     {
@@ -6438,7 +5955,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.883409+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.958446+01:00",
       "cancelled": false
     },
     {
@@ -6461,7 +5978,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.402731+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.485889+01:00",
       "cancelled": false
     },
     {
@@ -6484,7 +6001,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9306,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.253502+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.334213+01:00",
       "cancelled": false
     },
     {
@@ -6507,7 +6024,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243820+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324239+01:00",
       "cancelled": false
     },
     {
@@ -6530,7 +6047,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820759+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895421+01:00",
       "cancelled": false
     },
     {
@@ -6553,7 +6070,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063908+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.152090+01:00",
       "cancelled": false
     },
     {
@@ -6576,7 +6093,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742513+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817362+01:00",
       "cancelled": false
     },
     {
@@ -6599,7 +6116,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.281669+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.362939+01:00",
       "cancelled": false
     },
     {
@@ -6622,7 +6139,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112450+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.205177+01:00",
       "cancelled": false
     },
     {
@@ -6645,7 +6162,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.106096+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198257+01:00",
       "cancelled": false
     },
     {
@@ -6668,7 +6185,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979596+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060359+01:00",
       "cancelled": false
     },
     {
@@ -6691,7 +6208,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869934+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.944982+01:00",
       "cancelled": false
     },
     {
@@ -6714,7 +6231,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120221+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213458+01:00",
       "cancelled": false
     },
     {
@@ -6737,7 +6254,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378740+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461635+01:00",
       "cancelled": false
     },
     {
@@ -6760,7 +6277,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706718+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.779104+01:00",
       "cancelled": false
     },
     {
@@ -6783,7 +6300,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962398+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043180+01:00",
       "cancelled": false
     },
     {
@@ -6806,7 +6323,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.883433+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.958474+01:00",
       "cancelled": false
     },
     {
@@ -6829,7 +6346,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243846+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324262+01:00",
       "cancelled": false
     },
     {
@@ -6852,7 +6369,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742540+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817385+01:00",
       "cancelled": false
     },
     {
@@ -6875,7 +6392,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.371262+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.454106+01:00",
       "cancelled": false
     },
     {
@@ -6898,7 +6415,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.944676+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.022927+01:00",
       "cancelled": false
     },
     {
@@ -6921,7 +6438,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.106121+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198281+01:00",
       "cancelled": false
     },
     {
@@ -6944,7 +6461,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979620+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060384+01:00",
       "cancelled": false
     },
     {
@@ -6967,7 +6484,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869957+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.945006+01:00",
       "cancelled": false
     },
     {
@@ -6990,7 +6507,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120245+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213481+01:00",
       "cancelled": false
     },
     {
@@ -7013,7 +6530,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378763+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461658+01:00",
       "cancelled": false
     },
     {
@@ -7036,7 +6553,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706742+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.779127+01:00",
       "cancelled": false
     },
     {
@@ -7059,7 +6576,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962422+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043206+01:00",
       "cancelled": false
     },
     {
@@ -7082,7 +6599,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369395+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452217+01:00",
       "cancelled": false
     },
     {
@@ -7105,7 +6622,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171861+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251686+01:00",
       "cancelled": false
     },
     {
@@ -7128,7 +6645,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.388065+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.471085+01:00",
       "cancelled": false
     },
     {
@@ -7151,7 +6668,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243875+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324285+01:00",
       "cancelled": false
     },
     {
@@ -7174,7 +6691,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063934+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.152120+01:00",
       "cancelled": false
     },
     {
@@ -7197,7 +6714,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074934+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.165985+01:00",
       "cancelled": false
     },
     {
@@ -7220,7 +6737,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742571+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817410+01:00",
       "cancelled": false
     },
     {
@@ -7243,7 +6760,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.371289+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.454131+01:00",
       "cancelled": false
     },
     {
@@ -7266,7 +6783,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.944703+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.022952+01:00",
       "cancelled": false
     },
     {
@@ -7289,7 +6806,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.106144+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198305+01:00",
       "cancelled": false
     },
     {
@@ -7312,7 +6829,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979656+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060408+01:00",
       "cancelled": false
     },
     {
@@ -7335,7 +6852,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.788072+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863254+01:00",
       "cancelled": false
     },
     {
@@ -7358,7 +6875,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.869981+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.945029+01:00",
       "cancelled": false
     },
     {
@@ -7381,7 +6898,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120268+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213505+01:00",
       "cancelled": false
     },
     {
@@ -7404,7 +6921,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378786+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461684+01:00",
       "cancelled": false
     },
     {
@@ -7427,7 +6944,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706766+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.779151+01:00",
       "cancelled": false
     },
     {
@@ -7450,7 +6967,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962446+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043230+01:00",
       "cancelled": false
     },
     {
@@ -7473,7 +6990,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369417+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452241+01:00",
       "cancelled": false
     },
     {
@@ -7496,7 +7013,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171884+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251709+01:00",
       "cancelled": false
     },
     {
@@ -7519,7 +7036,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243898+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324308+01:00",
       "cancelled": false
     },
     {
@@ -7542,7 +7059,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.867875+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.942901+01:00",
       "cancelled": false
     },
     {
@@ -7565,7 +7082,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820791+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895451+01:00",
       "cancelled": false
     },
     {
@@ -7588,7 +7105,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063959+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.152144+01:00",
       "cancelled": false
     },
     {
@@ -7611,7 +7128,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074960+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.166015+01:00",
       "cancelled": false
     },
     {
@@ -7634,7 +7151,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742595+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817436+01:00",
       "cancelled": false
     },
     {
@@ -7657,7 +7174,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.371314+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.454156+01:00",
       "cancelled": false
     },
     {
@@ -7680,7 +7197,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112479+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.205207+01:00",
       "cancelled": false
     },
     {
@@ -7703,7 +7220,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.106170+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198329+01:00",
       "cancelled": false
     },
     {
@@ -7726,7 +7243,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979681+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060435+01:00",
       "cancelled": false
     },
     {
@@ -7749,7 +7266,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.788096+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863279+01:00",
       "cancelled": false
     },
     {
@@ -7772,7 +7289,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.870007+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.945054+01:00",
       "cancelled": false
     },
     {
@@ -7795,7 +7312,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.259882+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.340748+01:00",
       "cancelled": false
     },
     {
@@ -7818,7 +7335,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.143722+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.236553+01:00",
       "cancelled": false
     },
     {
@@ -7841,7 +7358,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120293+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213528+01:00",
       "cancelled": false
     },
     {
@@ -7864,7 +7381,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378809+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461707+01:00",
       "cancelled": false
     },
     {
@@ -7887,7 +7404,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706791+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.779176+01:00",
       "cancelled": false
     },
     {
@@ -7910,7 +7427,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962469+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043257+01:00",
       "cancelled": false
     },
     {
@@ -7933,7 +7450,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369443+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452266+01:00",
       "cancelled": false
     },
     {
@@ -7956,7 +7473,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171908+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251732+01:00",
       "cancelled": false
     },
     {
@@ -7979,7 +7496,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.402766+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.485925+01:00",
       "cancelled": false
     },
     {
@@ -8002,7 +7519,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9306,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.253538+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.334247+01:00",
       "cancelled": false
     },
     {
@@ -8025,7 +7542,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243921+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324330+01:00",
       "cancelled": false
     },
     {
@@ -8048,7 +7565,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.001554+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.082416+01:00",
       "cancelled": false
     },
     {
@@ -8071,7 +7588,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820818+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895477+01:00",
       "cancelled": false
     },
     {
@@ -8094,7 +7611,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.063983+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.152167+01:00",
       "cancelled": false
     },
     {
@@ -8117,7 +7634,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.074983+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.166039+01:00",
       "cancelled": false
     },
     {
@@ -8140,7 +7657,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742619+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817463+01:00",
       "cancelled": false
     },
     {
@@ -8163,7 +7680,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.281702+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.362973+01:00",
       "cancelled": false
     },
     {
@@ -8186,7 +7703,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112501+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.205230+01:00",
       "cancelled": false
     },
     {
@@ -8209,7 +7726,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.106196+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198353+01:00",
       "cancelled": false
     },
     {
@@ -8232,7 +7749,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.979709+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060460+01:00",
       "cancelled": false
     },
     {
@@ -8255,7 +7772,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.788119+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863304+01:00",
       "cancelled": false
     },
     {
@@ -8278,7 +7795,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.870033+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.945081+01:00",
       "cancelled": false
     },
     {
@@ -8301,7 +7818,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.259909+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.340772+01:00",
       "cancelled": false
     },
     {
@@ -8324,7 +7841,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.143745+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.236589+01:00",
       "cancelled": false
     },
     {
@@ -8347,7 +7864,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.120318+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213553+01:00",
       "cancelled": false
     },
     {
@@ -8370,7 +7887,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.378836+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461730+01:00",
       "cancelled": false
     },
     {
@@ -8393,7 +7910,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9448,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.706820+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.779201+01:00",
       "cancelled": false
     },
     {
@@ -8416,7 +7933,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.962492+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043280+01:00",
       "cancelled": false
     },
     {
@@ -8439,7 +7956,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369466+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452292+01:00",
       "cancelled": false
     },
     {
@@ -8462,7 +7979,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.171931+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251758+01:00",
       "cancelled": false
     },
     {
@@ -8485,7 +8002,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.388098+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.471115+01:00",
       "cancelled": false
     },
     {
@@ -8508,7 +8025,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.402790+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.485949+01:00",
       "cancelled": false
     },
     {
@@ -8531,7 +8048,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8696,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.243944+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324353+01:00",
       "cancelled": false
     },
     {
@@ -8554,7 +8071,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9452,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.001577+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.082440+01:00",
       "cancelled": false
     },
     {
@@ -8577,7 +8094,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.820842+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895502+01:00",
       "cancelled": false
     },
     {
@@ -8600,7 +8117,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9671,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.064005+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.152191+01:00",
       "cancelled": false
     },
     {
@@ -8623,7 +8140,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.075006+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.166064+01:00",
       "cancelled": false
     },
     {
@@ -8646,7 +8163,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8873,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.742656+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817488+01:00",
       "cancelled": false
     },
     {
@@ -8669,7 +8186,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9009,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.281725+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.362997+01:00",
       "cancelled": false
     },
     {
@@ -8692,7 +8209,7 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.112527+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.205253+01:00",
       "cancelled": false
     },
     {
@@ -8715,7 +8232,30 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9004,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.106219+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198380+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:1404-8-0530122026-TO#NIT-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "1404-8-0530122026-TO#NIT-00",
+      "journeyRef": "1404-8-0530122026-TO#NIT-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus 1404",
+      "origin": "Turin (Vittorio Emanuele)",
+      "destination": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianStop": "Sanremo",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T09:50:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T11:00:00+01:00",
+      "etaTurbieIso": "2026-12-20T10:34:15+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "10:34",
+      "etaTurbieDisplay": "10h34",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.6321,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.060486+01:00",
       "cancelled": false
     },
     {
@@ -8738,7 +8278,53 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.8992,
-      "sourceUpdatedAt": "2026-11-29T11:26:42.788145+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863332+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:404-1-0650122026-TO#MAA-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "404-1-0650122026-TO#MAA-00",
+      "journeyRef": "404-1-0650122026-TO#MAA-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus 404",
+      "origin": "Turin (Vittorio Emanuele)",
+      "destination": "Marseille (Saint-Charles)",
+      "lastItalianStop": "Savona (Stazione FS)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T10:10:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T12:30:00+01:00",
+      "etaTurbieIso": "2026-12-20T12:11:45+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "12:11",
+      "etaTurbieDisplay": "12h11",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8696,
+      "sourceUpdatedAt": "2026-11-30T12:38:34.945105+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:728-13-0855122026-GNF#BAC-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "728-13-0855122026-GNF#BAC-00",
+      "journeyRef": "728-13-0855122026-GNF#BAC-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus 728",
+      "origin": "Genoa (Fanti d'Italia/Principe bus station)",
+      "destination": "Barcelona (Bus Terminal Nord)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T09:55:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T13:05:00+01:00",
+      "etaTurbieIso": "2026-12-20T12:45:51+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "12:45",
+      "etaTurbieDisplay": "12h45",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8992,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.340799+01:00",
       "cancelled": false
     },
     {
@@ -8761,7 +8347,99 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.6321,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.143775+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.236614+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:798-1-0820122026-MIO#MAA-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "798-1-0820122026-MIO#MAA-00",
+      "journeyRef": "798-1-0820122026-MIO#MAA-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus 798",
+      "origin": "Milan (Lampugnano bus station)",
+      "destination": "Marseille (Saint-Charles)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T11:40:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T15:05:00+01:00",
+      "etaTurbieIso": "2026-12-20T14:44:20+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "14:44",
+      "etaTurbieDisplay": "14h44",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8992,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.213576+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:1404-16-0600122026-GEN#NIT-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "1404-16-0600122026-GEN#NIT-00",
+      "journeyRef": "1404-16-0600122026-GEN#NIT-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus 1404",
+      "origin": "Geneva (central bus station)",
+      "destination": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianStop": "Sanremo",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T14:45:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T15:55:00+01:00",
+      "etaTurbieIso": "2026-12-20T15:29:15+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "15:29",
+      "etaTurbieDisplay": "15h29",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.6321,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.461754+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:482-1-0510122026-VE#MTP-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "482-1-0510122026-VE#MTP-00",
+      "journeyRef": "482-1-0510122026-VE#MTP-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus 482",
+      "origin": "Venice (Tronchetto)",
+      "destination": "Montpellier (Sabines)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice (Vauban Bus Station)",
+      "lastItalianScheduledIso": "2026-12-20T12:30:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T16:00:00+01:00",
+      "etaTurbieIso": "2026-12-20T15:48:24+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "15:48",
+      "etaTurbieDisplay": "15h48",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.9448,
+      "sourceUpdatedAt": "2026-11-30T12:38:34.779228+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:N1138-2-1025122026-MIO#LBO-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "N1138-2-1025122026-MIO#LBO-00",
+      "journeyRef": "N1138-2-1025122026-MIO#LBO-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus N1138",
+      "origin": "Milan (Lampugnano bus station)",
+      "destination": "Lisbon (Oriente)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T13:30:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T17:00:00+01:00",
+      "etaTurbieIso": "2026-12-20T16:38:50+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "16:38",
+      "etaTurbieDisplay": "16h38",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8992,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.043304+01:00",
       "cancelled": false
     },
     {
@@ -8784,7 +8462,53 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.7881,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.369489+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.452316+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:N719-16-1405122026-GNF#PQB-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "N719-16-1405122026-GNF#PQB-00",
+      "journeyRef": "N719-16-1405122026-GNF#PQB-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus N719",
+      "origin": "Genoa (Fanti d'Italia/Principe bus station)",
+      "destination": "Paris (Bercy Seine)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T15:05:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T18:10:00+01:00",
+      "etaTurbieIso": "2026-12-20T17:51:21+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "17:51",
+      "etaTurbieDisplay": "17h51",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8992,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.251782+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:728-11-1515122026-GNF#BAC-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "728-11-1515122026-GNF#BAC-00",
+      "journeyRef": "728-11-1515122026-GNF#BAC-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus 728",
+      "origin": "Genoa (Fanti d'Italia/Principe bus station)",
+      "destination": "Barcelona (Bus Terminal Nord)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T16:15:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T19:05:00+01:00",
+      "etaTurbieIso": "2026-12-20T18:47:52+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "18:47",
+      "etaTurbieDisplay": "18h47",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8992,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.485975+01:00",
       "cancelled": false
     },
     {
@@ -8807,7 +8531,283 @@
       "quality": "ESTIME_GTFS_SHAPE",
       "qualityLabel": "ESTIMÉ GTFS",
       "interpolationRatio": 0.9306,
-      "sourceUpdatedAt": "2026-11-29T11:26:43.253564+01:00",
+      "sourceUpdatedAt": "2026-11-30T12:38:35.334273+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:404-3-1355122026-TO#MAA-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "404-3-1355122026-TO#MAA-00",
+      "journeyRef": "404-3-1355122026-TO#MAA-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus 404",
+      "origin": "Turin (Vittorio Emanuele)",
+      "destination": "Marseille (Saint-Charles)",
+      "lastItalianStop": "Savona (Stazione FS)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T16:50:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T19:20:00+01:00",
+      "etaTurbieIso": "2026-12-20T19:00:26+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "19:00",
+      "etaTurbieDisplay": "19h00",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8696,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.324375+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:492-8-0700122026-M#NIT-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "492-8-0700122026-M#NIT-00",
+      "journeyRef": "492-8-0700122026-M#NIT-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus 492",
+      "origin": "Munich central bus station",
+      "destination": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice (Vauban Bus Station)",
+      "lastItalianScheduledIso": "2026-12-20T17:15:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T20:05:00+01:00",
+      "etaTurbieIso": "2026-12-20T19:55:41+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "19:55",
+      "etaTurbieDisplay": "19h55",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.9452,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.082464+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:N718-5-1435122026-FIV#BDX-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "N718-5-1435122026-FIV#BDX-00",
+      "journeyRef": "N718-5-1435122026-FIV#BDX-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus N718",
+      "origin": "Florence (Villa Costanza)",
+      "destination": "Bordeaux (Saint-Jean - Paludate)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T18:35:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T21:20:00+01:00",
+      "etaTurbieIso": "2026-12-20T21:03:22+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "21:03",
+      "etaTurbieDisplay": "21h03",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8992,
+      "sourceUpdatedAt": "2026-11-30T12:38:34.895528+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:N1719-2-1720122026-TO#CLF-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "N1719-2-1720122026-TO#CLF-00",
+      "journeyRef": "N1719-2-1720122026-TO#CLF-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus N1719",
+      "origin": "Turin (Vittorio Emanuele)",
+      "destination": "Clermont-Ferrand (Bus Station)",
+      "lastItalianStop": "Turin (Vittorio Emanuele)",
+      "nextFrenchStop": "Nice (Vauban Bus Station)",
+      "lastItalianScheduledIso": "2026-12-20T18:20:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-20T22:40:00+01:00",
+      "etaTurbieIso": "2026-12-20T22:31:26+01:00",
+      "etaTurbieDate": "2026-12-20",
+      "etaTurbieTime": "22:31",
+      "etaTurbieDisplay": "22h31",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.9671,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.152217+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:N758-3-1715122026-FIV#BAC-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "N758-3-1715122026-FIV#BAC-00",
+      "journeyRef": "N758-3-1715122026-FIV#BAC-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus N758",
+      "origin": "Florence (Villa Costanza)",
+      "destination": "Barcelona (Bus Terminal Nord)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T21:25:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-21T00:20:00+01:00",
+      "etaTurbieIso": "2026-12-21T00:02:21+01:00",
+      "etaTurbieDate": "2026-12-21",
+      "etaTurbieTime": "00:02",
+      "etaTurbieDisplay": "00h02",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8992,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.166092+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:N778-3-1920122026-BG#TLS-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "N778-3-1920122026-BG#TLS-00",
+      "journeyRef": "N778-3-1920122026-BG#TLS-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus N778",
+      "origin": "Bergamo (Bus Station)",
+      "destination": "Toulouse (Blagnac Airport)",
+      "lastItalianStop": "Turin (Vittorio Emanuele)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-20T23:15:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-21T03:20:00+01:00",
+      "etaTurbieIso": "2026-12-21T02:52:23+01:00",
+      "etaTurbieDate": "2026-12-21",
+      "etaTurbieTime": "02:52",
+      "etaTurbieDisplay": "02h52",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8873,
+      "sourceUpdatedAt": "2026-11-30T12:38:34.817512+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:N523-3-1535122026-NAP#MAA-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "N523-3-1535122026-NAP#MAA-00",
+      "journeyRef": "N523-3-1535122026-NAP#MAA-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus N523",
+      "origin": "Naples (FS Park Stazione Centrale)",
+      "destination": "Marseille (Saint-Charles)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-21T02:30:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-21T05:20:00+01:00",
+      "etaTurbieIso": "2026-12-21T05:03:09+01:00",
+      "etaTurbieDate": "2026-12-21",
+      "etaTurbieTime": "05:03",
+      "etaTurbieDisplay": "05h03",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.9009,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.363021+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:N728-4-1915122026-M#BAC-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "N728-4-1915122026-M#BAC-00",
+      "journeyRef": "N728-4-1915122026-M#BAC-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus N728",
+      "origin": "Munich central bus station",
+      "destination": "Barcelona (Bus Terminal Nord)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-21T05:15:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-21T08:05:00+01:00",
+      "etaTurbieIso": "2026-12-21T07:47:52+01:00",
+      "etaTurbieDate": "2026-12-21",
+      "etaTurbieTime": "07:47",
+      "etaTurbieDisplay": "07h47",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8992,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.205277+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:N482-1-1700122026-ZAG#MAP-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "N482-1-1700122026-ZAG#MAP-00",
+      "journeyRef": "N482-1-1700122026-ZAG#MAP-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus N482",
+      "origin": "Zagreb (Bus Station)",
+      "destination": "Marseille Airport (Bus Station)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-21T06:50:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-21T09:35:00+01:00",
+      "etaTurbieIso": "2026-12-21T09:18:34+01:00",
+      "etaTurbieDate": "2026-12-21",
+      "etaTurbieTime": "09:18",
+      "etaTurbieDisplay": "09h18",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.9004,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.198406+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:N1501-2-1850122026-SAC#NIT-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "N1501-2-1850122026-SAC#NIT-00",
+      "journeyRef": "N1501-2-1850122026-SAC#NIT-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus N1501",
+      "origin": "Sala Consilina",
+      "destination": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianStop": "Genoa (Fanti d'Italia/Principe bus station)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-21T09:15:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-21T11:55:00+01:00",
+      "etaTurbieIso": "2026-12-21T11:38:52+01:00",
+      "etaTurbieDate": "2026-12-21",
+      "etaTurbieTime": "11:38",
+      "etaTurbieDisplay": "11h38",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.8992,
+      "sourceUpdatedAt": "2026-11-30T12:38:34.863358+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:N456A-2-1110122026-LBI#MAR-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "N456A-2-1110122026-LBI#MAR-00",
+      "journeyRef": "N456A-2-1110122026-LBI#MAR-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus N456A",
+      "origin": "Lublin, Bus Station Lublin",
+      "destination": "Marseille (Saint-Antoine)",
+      "lastItalianStop": "Sanremo",
+      "nextFrenchStop": "Nice (Vauban Bus Station)",
+      "lastItalianScheduledIso": "2026-12-21T16:35:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-21T18:00:00+01:00",
+      "etaTurbieIso": "2026-12-21T17:41:59+01:00",
+      "etaTurbieDate": "2026-12-21",
+      "etaTurbieTime": "17:41",
+      "etaTurbieDisplay": "17h41",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.7881,
+      "sourceUpdatedAt": "2026-11-30T12:38:34.958514+01:00",
+      "cancelled": false
+    },
+    {
+      "id": "flix:1922-3-0010122026-GAI#BCN-00:2026-12-20",
+      "company": "FlixBus",
+      "tripId": "1922-3-0010122026-GAI#BCN-00",
+      "journeyRef": "1922-3-0010122026-GAI#BCN-00",
+      "serviceDate": "2026-12-20",
+      "line": "FlixBus 1922",
+      "origin": "Galați (Autogara Zellit)",
+      "destination": "Barcelona (Airport Josep Tarradellas - El Prat - T2C)",
+      "lastItalianStop": "Turin (Vittorio Emanuele)",
+      "nextFrenchStop": "Nice Airport (Bus Station - Terminal 1)",
+      "lastItalianScheduledIso": "2026-12-21T15:25:00+01:00",
+      "nextFrenchScheduledIso": "2026-12-21T19:10:00+01:00",
+      "etaTurbieIso": "2026-12-21T18:54:24+01:00",
+      "etaTurbieDate": "2026-12-21",
+      "etaTurbieTime": "18:54",
+      "etaTurbieDisplay": "18h54",
+      "quality": "ESTIME_GTFS_SHAPE",
+      "qualityLabel": "ESTIMÉ GTFS",
+      "interpolationRatio": 0.9306,
+      "sourceUpdatedAt": "2026-11-30T12:38:35.334297+01:00",
       "cancelled": false
     }
   ]
