@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bf-suite-v67-live-api-no-cache';
+const CACHE_NAME = 'bf-suite-v68-live-api-no-cache';
 
 const URLS_TO_CACHE = [
   './',
